@@ -1,0 +1,497 @@
+\documentclass[UTF8,fontset=windows,zihao=5]{ctexart}
+\usepackage[a4paper,left=19mm,right=19mm,top=18mm,bottom=19mm]{geometry}
+\usepackage{xcolor,graphicx}
+\definecolor{ink}{HTML}{172F48}
+\definecolor{sea}{HTML}{006967}
+\definecolor{mut}{HTML}{496072}
+\definecolor{rust}{HTML}{AD4427}
+\definecolor{pale}{HTML}{BCCDD0}
+\pagestyle{empty}\parindent0pt\setlength{\parskip}{0pt}
+\newcommand{\ft}[2]{\fontsize{#1}{#2}\selectfont}
+\newcommand{\linebar}{\par{\color{pale}\hrule height .45pt}\par}
+\newcommand{\head}[3]{{\color{sea}\ft{9}{12}\sffamily 中国海洋大学\quad 马克思主义基本原理\hfill 2026 秋季学期\quad / \quad #1\par}\vskip 3mm\linebar\vskip 4mm
+{\heiti\ft{20}{25}#2\par}\vskip 2mm{\color{mut}\ft{9.5}{14}#3\par}\vskip 4mm}
+\newcommand{\foot}{\vfill\linebar\vskip 2mm{\ft{9}{12}\color{mut}期末复习\quad / \quad 按题库位置加权\hfill \thepage\quad / \quad 12\par}\newpage}
+\newcommand{\subt}[1]{\par\vskip 4mm{\color{sea}\heiti\ft{12}{17}#1\par}\vskip 1mm}
+\newcommand{\badge}[1]{{\sffamily\bfseries\color{\if S#1rust\else sea\fi}#1}}
+\newcommand{\itemrow}[5]{\linebar\vskip 2mm{\ft{11.5}{15}\makebox[7mm][l]{\badge{#1}}{\color{mut}\sffamily #2}\quad{\heiti #3}\hfill{\color{sea}\ft{9}{13}#4}\par}\vskip .8mm{\ft{10}{15}#5\par}\vfill}
+\begin{document}\color{ink}\ft{10.5}{16}
+\head{优先级}{期末复习重点分级}{共 856 道题，按汇总原编号整理为 96 个考点。先看下表，再按页码回到各专题复习。}
+{\renewcommand{\arraystretch}{1.55}\ft{10}{13}\setlength{\tabcolsep}{0pt}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rllrrrrrr}\hline 排名&编号&S 级考点&单选&多选&材料&合计&加权分&页\\\hline
+1 & 2.3 & 哲学派别与代表 & 24 & 8 & 1 & 33 & \textcolor{rust}{50.50} & 4\\
+2 & 6.3a & 对立统一与矛盾分析 & 11 & 10 & 12 & 33 & \textcolor{rust}{48.74} & 5\\
+3 & 7.6 & 实践与认识 & 8 & 7 & 13 & 28 & \textcolor{rust}{42.21} & 6\\
+4 & 12.2 & 商品二因素与劳动二重性 & 20 & 8 & 1 & 29 & \textcolor{rust}{41.09} & 8\\
+5 & 10.2 & 生产力与生产关系 & 12 & 11 & 4 & 27 & \textcolor{rust}{40.94} & 7\\
+6 & 1.2 & 经典著作与两大发现 & 19 & 5 & 0 & 24 & \textcolor{rust}{38.04} & 3\\
+7 & 9.5 & 社会存在与社会意识 & 6 & 7 & 12 & 25 & \textcolor{rust}{37.86} & 7\\
+8 & 7.9 & 感性认识与理性认识 & 16 & 6 & 2 & 24 & \textcolor{rust}{37.34} & 6\\
+9 & 6.3b & 矛盾的普遍性与特殊性 & 5 & 4 & 14 & 23 & \textcolor{rust}{36.28} & 5\\
+10 & 11.8 & 人民群众创造历史 & 4 & 8 & 11 & 23 & \textcolor{rust}{34.25} & 8\\
+11 & 15.2 & 科学社会主义基本原则 & 7 & 13 & 1 & 21 & \textcolor{rust}{32.61} & 10\\
+12 & 5.2 & 普遍联系 & 6 & 4 & 10 & 20 & \textcolor{rust}{31.89} & 5\\
+13 & 1.6 & 鲜明特征 & 11 & 7 & 3 & 21 & \textcolor{rust}{31.18} & 3\\
+\hline\end{tabular*}\par}
+\subt{怎样安排第一轮复习}
+先做单选 372、373、374，分别辨认哲学派别、人工智能和新事物。再做材料 106、107、108，练习把同一段背景拆成不同设问。第 2 页可按原理选题，第 12 页可逐题自测。\par
+\subt{分级和计数方法}
+单选 379 题、多选 367 题、材料 110 题。各题型内第 $i$ 题的权重为 $w_i=1+(i-1)/(N-1)$，$N$ 为该题型题数。首题计 1 分，末题计 2 分。按未舍入的加权总分分级。\par
+\badge{S} 优先掌握 $\geq30$（13 项）\quad \badge{A} 重点复习 $[15,30)$（23 项）\quad \badge{B} 巩固 $[7.5,15)$（22 项）\quad \badge{C} 查漏 $<7.5$（38 项）\par
+\subt{统计边界}
+按题干、选项和材料设问人工归类。同题同考点只计一次，跨考点分别计，重复出题按不同题号保留。18 题在汇总中没有直接对应项，另列于逐题对照表。题序仅作新近程度的近似，分级不代表押题概率。\par
+\foot
+\head{原理索引}{17 条主要原理的出题分布}{序号沿用汇总末页。按综合加权分降序排列，末列列出最近至多 3 道相关材料题。}
+{\renewcommand{\arraystretch}{1.24}\ft{10}{13}\setlength{\tabcolsep}{0pt}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rlcrrrl}\hline 原号&原理&级别&总题数&加权分&材料数&材料题号\\\hline
+4 & 对立统一 & S & 55 & 83.31 & 25 & 103、106、110\\
+12 & 社会基本矛盾规律 & S & 49 & 77.83 & 12 & 104、105、109\\
+1 & 物质与意识 & S & 30 & 46.49 & 1 & 21\\
+7 & 实践与认识 & S & 28 & 42.21 & 13 & 92、101、108\\
+11 & 社会存在与社会意识 & S & 25 & 37.86 & 12 & 96、106、107\\
+15 & 人民群众创造历史 & S & 23 & 34.25 & 11 & 84、102、107\\
+2 & 普遍联系 & S & 20 & 31.89 & 10 & 100、102、108\\
+6 & 否定之否定 & A & 19 & 28.71 & 5 & 89、93、97\\
+14 & 科技的社会作用 & A & 17 & 27.78 & 8 & 100、104、110\\
+9 & 真理的绝对性与相对性 & A & 16 & 25.97 & 5 & 82、86、87\\
+5 & 量变质变 & A & 16 & 24.81 & 2 & 91、109\\
+3 & 变化发展 & A & 14 & 21.65 & 3 & 95、101、105\\
+16 & 价值规律 & A & 14 & 19.26 & 3 & 20、25、30\\
+0 & 世界的物质统一性 & B & 7 & 10.14 & 2 & 31、71\\
+8 & 认识的辩证发展 & B & 6 & 8.87 & 4 & 53、94、103\\
+13 & 社会形态更替 & C & 5 & 7.36 & 0 & ---\\
+10 & 真理与价值 & C & 3 & 5.18 & 0 & ---\\
+\hline\end{tabular*}\par}
+\subt{合并时如何计分}
+第 5 条合并 6.3a、6.3b，第 13 条合并 10.1 至 10.3，第 2 条包含人工智能与意识。各组内部按题号去重。例如材料 79 的两问同属对立统一，合并后只计 1 题。\par
+\subt{同一主题可以考不同原理}
+材料 93、97 都考否定之否定，但切入点不同。第 93 题问战胜困难，写前进性与曲折性。第 97 题问守正创新，写扬弃，具体交代保留什么、克服什么、发展什么。\par
+\subt{如何查阅后文}
+第 3 至 11 页按原汇总逐页编排。左侧为级别，右侧为未加权题次。4.4b 和 6.3b 分别标在原条目第（4）小项旁，其余部分为 a。材料题原卷未提供标准答案，提示供自测。\par
+\foot
+\begingroup\setlength{\unitlength}{1bp}\begin{picture}(487,715)
+\put(0,708){\makebox[487bp][s]{\color{sea}\sffamily\ft{9}{12}期末复习\quad / \quad 原文分级\hfill 级别在左\quad 题次在右}}
+\put(0,698){\color{pale}\rule{487bp}{.45pt}}
+\put(0,658){\makebox[487bp][c]{\color{black}\heiti\ft{18}{21}“马克思主义基本原理”期末复习知识点汇总}}
+\put(0,629){\makebox[487bp][c]{\color{black}\kaishu\ft{14}{21}（根据《马克思主义基本原理》2023 版修订）}}
+\put(0,568){\makebox[487bp][c]{\color{black}\kaishu\ft{14}{21}专题一  马克思主义：关于无产阶级和人类解放的科学}}
+\put(-12,548){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,548){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}15}}
+\put(23.7,548){\resizebox{312.1bp}{!}{\color{black}\fangsong\ft{12}{20}1、马克思主义产生的经济社会根源、阶级基础和思想来源}}
+\put(-12,528){\makebox[22bp][c]{\ft{10}{12}\badge{S}}}\put(480,528){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}24}}
+\put(23.7,528){\resizebox{360.1bp}{!}{\color{black}\fangsong\ft{12}{20}2、马克思、恩格斯的主要代表著作及其核心思想内容或标志意义：}}
+\put(35.7,508){\resizebox{427.5bp}{!}{\color{black}\fangsong\ft{12}{20}（1）马克思的《关于费尔巴哈的提纲》，被恩格斯称为“包含着新世界观的天才萌}}
+\put(23.7,488){\resizebox{426.1bp}{!}{\color{black}\fangsong\ft{12}{20}芽的第一个文件”，它系统论述了实践的观点，揭示了科学实践观的基本内容；}}
+\put(35.7,468){\resizebox{433.2bp}{!}{\color{black}\fangsong\ft{12}{20}（2）马恩合著的《德意志意识形态》，首次系统阐述了历史唯物主义的基本观点，}}
+\put(23.7,448){\resizebox{162.0bp}{!}{\color{black}\fangsong\ft{12}{20}实现了历史观上的伟大变革；}}
+\put(35.7,428){\resizebox{427.6bp}{!}{\color{black}\fangsong\ft{12}{20}（3）马恩合著的《共产党宣言》，是世界上第一个无产阶级政党的党纲，它的发表}}
+\put(23.7,408){\resizebox{174.0bp}{!}{\color{black}\fangsong\ft{12}{20}标志着马克思主义的公开问世；}}
+\put(35.7,388){\resizebox{427.6bp}{!}{\color{black}\fangsong\ft{12}{20}（4）马克思所著的《资本论》，系统阐述了剩余价值学说，揭示了资本主义生产关}}
+\put(23.7,368){\resizebox{66.0bp}{!}{\color{black}\fangsong\ft{12}{20}系的秘密；}}
+\put(35.7,348){\resizebox{427.5bp}{!}{\color{black}\fangsong\ft{12}{20}（5）1871~年3~月，巴黎工人起义并成立巴黎公社，马克思代表第一国际写出了著}}
+\put(23.7,328){\resizebox{439.1bp}{!}{\color{black}\fangsong\ft{12}{20}名的《法兰西内战》，高度赞扬了巴黎工人的伟大创举，科学总结了巴黎公社的历史}}
+\put(23.7,308){\resizebox{42.0bp}{!}{\color{black}\fangsong\ft{12}{20}经验。}}
+\put(35.7,288){\resizebox{336.1bp}{!}{\color{black}\fangsong\ft{12}{20}（6）唯物史观和剩余价值学说是马克思一生的两个伟大发现。}}
+\put(35.7,268){\resizebox{427.2bp}{!}{\color{black}\fangsong\ft{12}{20}（7）恩格斯所著《反杜林论》，被称为“马克思主义的百科全书”，首次对马克思}}
+\put(23.7,248){\resizebox{438.1bp}{!}{\color{black}\fangsong\ft{12}{20}主义的三个组成部分——哲学、政治经济学和科学社会主义作了全面系统的阐述；}}
+\put(35.7,228){\resizebox{427.6bp}{!}{\color{black}\fangsong\ft{12}{20}（8）恩格斯所著《路德维希·费尔巴哈和德国古典哲学的终结》，系统阐述了马克}}
+\put(23.7,208){\resizebox{258.0bp}{!}{\color{black}\fangsong\ft{12}{20}思主义哲学同其思想来源德国古典哲学的关系。}}
+\put(-12,188){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,188){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}5}}
+\put(23.7,188){\resizebox{156.0bp}{!}{\color{black}\fangsong\ft{12}{20}3、马克思主义的传播与发展}}
+\put(35.7,168){\resizebox{240.0bp}{!}{\color{black}\fangsong\ft{12}{20}（1）列宁结合俄国实际对马克思主义的发展}}
+\put(35.7,148){\resizebox{396.1bp}{!}{\color{black}\fangsong\ft{12}{20}（2）马克思主义中国化时代化的基本路径、主要理论成果及三次伟大飞跃}}
+\put(-12,128){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,128){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}12}}
+\put(23.7,128){\resizebox{216.0bp}{!}{\color{black}\fangsong\ft{12}{20}4、马克思主义的科学内涵、组成部分；}}
+\put(-12,108){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,108){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}4}}
+\put(23.7,108){\resizebox{336.1bp}{!}{\color{black}\fangsong\ft{12}{20}5、马克思主义基本原理的内涵及其与马克思主义之间的关系；}}
+\put(-12,88){\makebox[22bp][c]{\ft{10}{12}\badge{S}}}\put(480,88){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}21}}
+\put(23.7,88){\resizebox{439.3bp}{!}{\color{black}\fangsong\ft{12}{20}6、马克思主义的基本特征（科学性、人民性、实践性、发展性；用一句话来概括就}}
+\put(23.7,68){\resizebox{150.0bp}{!}{\color{black}\fangsong\ft{12}{20}是科学性与革命性的统一）}}
+\put(-12,48){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,48){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}9}}
+\put(23.7,48){\resizebox{252.0bp}{!}{\color{black}\fangsong\ft{12}{20}7、学习马克思主义理论的正确态度和科学方法}}
+\end{picture}\par\endgroup
+\foot
+\begingroup\setlength{\unitlength}{1bp}\begin{picture}(487,715)
+\put(0,708){\makebox[487bp][s]{\color{sea}\sffamily\ft{9}{12}期末复习\quad / \quad 原文分级\hfill 级别在左\quad 题次在右}}
+\put(0,698){\color{pale}\rule{487bp}{.45pt}}
+\put(0,626){\makebox[487bp][c]{\color{black}\kaishu\ft{14}{21}专题二  新唯物主义：人类哲学史上的伟大变革}}
+\put(-12,606){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,606){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}0}}
+\put(23.7,606){\resizebox{108.0bp}{!}{\color{black}\fangsong\ft{12}{20}1、哲学的基本内涵}}
+\put(-12,586){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,586){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}9}}
+\put(23.7,586){\resizebox{228.0bp}{!}{\color{black}\fangsong\ft{12}{20}2、哲学的基本问题及其所包含的两个方面}}
+\put(-12,566){\makebox[22bp][c]{\ft{10}{12}\badge{S}}}\put(480,566){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}33}}
+\put(23.7,566){\resizebox{240.0bp}{!}{\color{black}\fangsong\ft{12}{20}3、哲学的主要观点、内部形态及其代表人物}}
+\put(23.7,546){\resizebox{156.0bp}{!}{\color{black}\fangsong\ft{12}{20}~~（1）唯心主义和唯物主义}}
+\put(35.7,526){\resizebox{132.0bp}{!}{\color{black}\fangsong\ft{12}{20}（2）辩证法和形而上学}}
+\put(0,468){\makebox[487bp][c]{\color{black}\kaishu\ft{14}{21}专题三  科学的实践观：全部社会生活在本质上是实践的}}
+\put(-12,448){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,448){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}4}}
+\put(23.7,448){\resizebox{439.3bp}{!}{\color{black}\fangsong\ft{12}{20}1、实践性是马克思主义理论区别于其他理论的根本特征；实践的观点是马克思主义}}
+\put(23.7,428){\resizebox{439.5bp}{!}{\color{black}\fangsong\ft{12}{20}最首要、最基本的观点；马克思主义的新的天才世界观产生是以科学的实践观的创立}}
+\put(23.7,408){\resizebox{90.0bp}{!}{\color{black}\fangsong\ft{12}{20}为前提和基础。}}
+\put(-12,388){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,388){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}7}}
+\put(23.7,388){\resizebox{120.0bp}{!}{\color{black}\fangsong\ft{12}{20}2、实践的内涵与结构}}
+\put(-12,368){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,368){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}13}}
+\put(23.7,368){\resizebox{168.0bp}{!}{\color{black}\fangsong\ft{12}{20}3、实践的基本形式、基本特征}}
+\put(-12,348){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,348){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}6}}
+\put(23.7,348){\resizebox{336.1bp}{!}{\color{black}\fangsong\ft{12}{20}4、马克思“全部社会生活在本质上是实践的”这一命题的含义}}
+\put(-12,328){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,328){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}2}}
+\put(23.7,328){\resizebox{120.0bp}{!}{\color{black}\fangsong\ft{12}{20}5、科学实践观的意义}}
+\put(0,270){\makebox[487bp][c]{\color{black}\kaishu\ft{14}{21}专题四  辩证唯物论：多样的世界统一于物质}}
+\put(-12,250){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,250){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}3}}
+\put(23.7,250){\resizebox{439.1bp}{!}{\color{black}\fangsong\ft{12}{20}1、旧唯物主义的缺点（忽视实践的能动性，即未从主体的能动实践活动去理解现实}}
+\put(23.7,230){\resizebox{114.0bp}{!}{\color{black}\fangsong\ft{12}{20}事物；形而上学性）}}
+\put(-12,210){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,210){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}10}}
+\put(23.7,210){\resizebox{204.0bp}{!}{\color{black}\fangsong\ft{12}{20}2、马克思主义的物质观及其理论意义}}
+\put(-12,190){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,190){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}7}}
+\put(23.7,190){\resizebox{180.0bp}{!}{\color{black}\fangsong\ft{12}{20}3、人类社会的物质性的主要表现}}
+\put(-12,170){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,170){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}19}}
+\put(23.7,170){\resizebox{204.0bp}{!}{\color{black}\fangsong\ft{12}{20}4、物质和意识的辩证关系、主要表现}}
+\put(35.7,150){\resizebox{324.1bp}{!}{\color{black}\fangsong\ft{12}{20}（1）辩证关系：物质决定意识，意识对物质具有能动反作用}}
+\put(35.7,130){\resizebox{360.1bp}{!}{\color{black}\fangsong\ft{12}{20}（2）物质决定意识的主要表现（从意识的起源和本质两个方面看）}}
+\put(35.7,110){\resizebox{180.0bp}{!}{\color{black}\fangsong\ft{12}{20}（3）意识的能动作用的主要表现}}
+\put(-12,90){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,90){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}11}}
+\put(35.7,90){\resizebox{252.0bp}{!}{\color{black}\fangsong\ft{12}{20}（4）人工智能的实质，及其与人类意识的关系}}
+\put(-12,70){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,70){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}12}}
+\put(23.7,70){\resizebox{84.0bp}{!}{\color{black}\fangsong\ft{12}{20}5、运动与静止}}
+\put(23.7,50){\resizebox{204.0bp}{!}{\color{black}\fangsong\ft{12}{20}~~（1）运动的内涵及其与物质的关系}}
+\end{picture}\par\endgroup
+\foot
+\begingroup\setlength{\unitlength}{1bp}\begin{picture}(487,715)
+\put(0,708){\makebox[487bp][s]{\color{sea}\sffamily\ft{9}{12}期末复习\quad / \quad 原文分级\hfill 级别在左\quad 题次在右}}
+\put(0,698){\color{pale}\rule{487bp}{.45pt}}
+\put(23.7,664){\resizebox{180.0bp}{!}{\color{black}\fangsong\ft{12}{20}~~（2）静止的内涵及其两种状态}}
+\put(23.7,644){\resizebox{168.0bp}{!}{\color{black}\fangsong\ft{12}{20}~~（3）运动与静止的辩证关系}}
+\put(-12,624){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,624){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}5}}
+\put(23.7,624){\resizebox{276.0bp}{!}{\color{black}\fangsong\ft{12}{20}6、时间和空间的内涵、特点及其与物质运动的关系}}
+\put(-12,604){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,604){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}7}}
+\put(23.7,604){\resizebox{264.0bp}{!}{\color{black}\fangsong\ft{12}{20}7、世界的物质统一性原理的意义及其方法论要求}}
+\put(47.7,584){\resizebox{415.3bp}{!}{\color{black}\fangsong\ft{12}{20}意义：世界的物质统一性原理是辩证唯物主义最基本、最核心的观点，是马克思}}
+\put(23.7,564){\resizebox{439.4bp}{!}{\color{black}\fangsong\ft{12}{20}主义的基石，有助于我们树立唯物主义科学世界观，为我们进一步确立正确的人生观}}
+\put(23.7,544){\resizebox{150.0bp}{!}{\color{black}\fangsong\ft{12}{20}和价值观奠定坚实的基础。}}
+\put(47.7,524){\resizebox{415.5bp}{!}{\color{black}\fangsong\ft{12}{20}方法论要求：该原理对应的思想路线和思想方法：在认识世界和改造世界的过程}}
+\put(23.7,504){\resizebox{439.4bp}{!}{\color{black}\fangsong\ft{12}{20}中，摒弃一切无视客观世界及其规律性的思想观念，遵循一切从实际出发、实事求是}}
+\put(23.7,484){\resizebox{439.5bp}{!}{\color{black}\fangsong\ft{12}{20}的原则。具体到新时代中国特色社会主义事业的进程来说，我们要从我国最大国情出}}
+\put(23.7,464){\resizebox{174.0bp}{!}{\color{black}\fangsong\ft{12}{20}发，这个“最大国情”是什么。}}
+\put(0,406){\makebox[487bp][c]{\color{black}\kaishu\ft{14}{21}专题五  唯物辩证法（一）：联系和发展及其基本环节}}
+\put(-12,386){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,386){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}2}}
+\put(23.7,386){\resizebox{439.1bp}{!}{\color{black}\fangsong\ft{12}{20}1、世界万物都处于普遍联系之中，普遍联系引起事物的变化发展。联系和发展的观}}
+\put(23.7,366){\resizebox{330.1bp}{!}{\color{black}\fangsong\ft{12}{20}点是唯物辩证法的总观点，集中体现了唯物辩证法的总特征。}}
+\put(-12,346){\makebox[22bp][c]{\ft{10}{12}\badge{S}}}\put(480,346){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}20}}
+\put(23.7,346){\resizebox{120.0bp}{!}{\color{black}\fangsong\ft{12}{20}2、联系的内涵、特点}}
+\put(-12,326){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,326){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}14}}
+\put(23.7,326){\resizebox{264.0bp}{!}{\color{black}\fangsong\ft{12}{20}3、发展的内涵与实质；新事物不可战胜的原因。}}
+\put(0,268){\makebox[487bp][c]{\color{black}\kaishu\ft{14}{21}专题六  唯物辩证法（二）：世界变化发展的一般规律}}
+\put(-12,248){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,248){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}5}}
+\put(23.7,248){\resizebox{120.0bp}{!}{\color{black}\fangsong\ft{12}{20}1、规律的内涵与特征}}
+\put(-12,228){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,228){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}2}}
+\put(23.7,228){\resizebox{445.5bp}{!}{\color{black}\fangsong\ft{12}{20}2、唯物辩证法揭示了事物变化发展的一般规律，有哪几个？其中哪一个是根本规律。}}
+\put(-12,208){\makebox[22bp][c]{\ft{10}{12}\badge{S}}}\put(480,208){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}33}}
+\put(23.7,208){\resizebox{336.1bp}{!}{\color{black}\fangsong\ft{12}{20}3、对立统一规律：揭示事物普遍联系的内容和变化发展的动力}}
+\put(35.7,188){\resizebox{264.0bp}{!}{\color{black}\fangsong\ft{12}{20}（1）对立统一规律是唯物辩证法的实质和核心。}}
+\put(35.7,168){\resizebox{408.1bp}{!}{\color{black}\fangsong\ft{12}{20}（2）矛盾的同一性和斗争性的具体含义及其辩证关系，以及原理的指导意义}}
+\put(35.7,148){\resizebox{132.0bp}{!}{\color{black}\fangsong\ft{12}{20}（3）和谐与矛盾的关系}}
+\put(-12,128){\makebox[22bp][c]{\ft{10}{12}\badge{S}}}\put(480,128){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}23}}
+\put(35.7,128){\resizebox{384.1bp}{!}{\color{black}\fangsong\ft{12}{20}（4）矛盾的普遍性和特殊性的内涵及其辩证关系，以及原理的指导意义}}
+\put(-12,108){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,108){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}16}}
+\put(23.7,108){\resizebox{276.0bp}{!}{\color{black}\fangsong\ft{12}{20}4、量变质变规律：揭示事物变化发展的状态和形式}}
+\put(35.7,88){\resizebox{204.0bp}{!}{\color{black}\fangsong\ft{12}{20}（1）质、量、度的内涵以及度的启示}}
+\put(35.7,68){\resizebox{228.0bp}{!}{\color{black}\fangsong\ft{12}{20}（2）质变与量变的内涵及其辩证关系原理}}
+\put(-12,48){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,48){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}19}}
+\put(23.7,48){\resizebox{384.1bp}{!}{\color{black}\fangsong\ft{12}{20}5、否定之否定规律：揭示事物变化发展的道路和趋势（或过程和方向）}}
+\end{picture}\par\endgroup
+\foot
+\begingroup\setlength{\unitlength}{1bp}\begin{picture}(487,715)
+\put(0,708){\makebox[487bp][s]{\color{sea}\sffamily\ft{9}{12}期末复习\quad / \quad 原文分级\hfill 级别在左\quad 题次在右}}
+\put(0,698){\color{pale}\rule{487bp}{.45pt}}
+\put(35.7,664){\resizebox{216.0bp}{!}{\color{black}\fangsong\ft{12}{20}（1）唯物辩证法揭示的否定的科学内涵}}
+\put(35.7,644){\resizebox{300.1bp}{!}{\color{black}\fangsong\ft{12}{20}（2）事物的辩证发展过程所经过的两次否定、三个阶段}}
+\put(35.7,624){\resizebox{228.0bp}{!}{\color{black}\fangsong\ft{12}{20}（3）否定之否定规律的内容及其指导意义}}
+\put(0,566){\makebox[487bp][c]{\color{black}\kaishu\ft{14}{21}专题七  辩证唯物认识论：实践基础上的能动反映与无限发展}}
+\put(-12,546){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,546){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}3}}
+\put(23.7,546){\resizebox{439.6bp}{!}{\color{black}\fangsong\ft{12}{20}1、认识论哲学的基本问题，及其两种对立观点（可知论与不可知论）；可知论中的两}}
+\put(23.7,526){\resizebox{439.5bp}{!}{\color{black}\fangsong\ft{12}{20}种观点，也就是认识的本质问题上的两条根本对立的路线（从思想和感觉到物的唯心}}
+\put(23.7,506){\resizebox{306.1bp}{!}{\color{black}\fangsong\ft{12}{20}主义认识路线和从物到感觉和思想的唯物主义认识路线）}}
+\put(-12,486){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,486){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}5}}
+\put(23.7,486){\resizebox{439.2bp}{!}{\color{black}\fangsong\ft{12}{20}2、唯心主义认识论（先验论）对认识本质的回答及其两种主要观点（主观唯心主义}}
+\put(23.7,466){\resizebox{174.0bp}{!}{\color{black}\fangsong\ft{12}{20}认识论和客观唯心主义认识论）}}
+\put(-12,446){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,446){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}1}}
+\put(23.7,446){\resizebox{439.1bp}{!}{\color{black}\fangsong\ft{12}{20}3、唯物主义认识论（反映论）对认识本质的回答及其两种主要观点（旧唯物主义认}}
+\put(23.7,426){\resizebox{162.0bp}{!}{\color{black}\fangsong\ft{12}{20}识论和辩证唯物主义认识论）}}
+\put(-12,406){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,406){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}2}}
+\put(23.7,406){\resizebox{288.0bp}{!}{\color{black}\fangsong\ft{12}{20}4、旧唯物主义认识论对认识本质的回答及其两个缺陷}}
+\put(-12,386){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,386){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}13}}
+\put(23.7,386){\resizebox{348.1bp}{!}{\color{black}\fangsong\ft{12}{20}5、辩证唯物主义认识论对认识本质的科学回答及其两个突出特点}}
+\put(-12,366){\makebox[22bp][c]{\ft{10}{12}\badge{S}}}\put(480,366){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}28}}
+\put(23.7,366){\resizebox{396.1bp}{!}{\color{black}\fangsong\ft{12}{20}6、实践与认识的关系：实践是认识的基础，在认识活动中起决定性作用。}}
+\put(47.7,346){\resizebox{415.3bp}{!}{\color{black}\fangsong\ft{12}{20}具体体现在：实践是认识的根本来源；实践是认识发展的动力；实践是认识的最}}
+\put(23.7,326){\resizebox{246.0bp}{!}{\color{black}\fangsong\ft{12}{20}终目的；实践是检验认识真理性的唯一标准。}}
+\put(-12,306){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,306){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}2}}
+\put(23.7,306){\resizebox{252.0bp}{!}{\color{black}\fangsong\ft{12}{20}7、认识活动兼具反映性（或摹写性）与创造性}}
+\put(-12,286){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,286){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}3}}
+\put(23.7,286){\resizebox{132.0bp}{!}{\color{black}\fangsong\ft{12}{20}8、认识运动的两次飞跃}}
+\put(-12,266){\makebox[22bp][c]{\ft{10}{12}\badge{S}}}\put(480,266){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}24}}
+\put(23.7,266){\resizebox{336.1bp}{!}{\color{black}\fangsong\ft{12}{20}9、感性认识与理性认识的内涵、表现形式、特点及其辩证关系}}
+\put(-12,246){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,246){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}5}}
+\put(23.7,246){\resizebox{282.0bp}{!}{\color{black}\fangsong\ft{12}{20}10、非理性因素的内容及其在认识活动中的重要作用}}
+\put(-12,226){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,226){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}1}}
+\put(23.7,226){\resizebox{439.3bp}{!}{\color{black}\fangsong\ft{12}{20}11、理论回到实践的必要性：一是理论只有回到实践，才能真正实现对客观世界的改}}
+\put(23.7,206){\resizebox{390.1bp}{!}{\color{black}\fangsong\ft{12}{20}造，显示出理论的作用；二是理论只有回到实践，才能得到检验和发展。}}
+\put(-12,186){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,186){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}6}}
+\put(23.7,186){\resizebox{210.0bp}{!}{\color{black}\fangsong\ft{12}{20}12、认识运动的辩证发展过程及其特征}}
+\put(0,128){\makebox[487bp][c]{\color{black}\kaishu\ft{14}{21}专题八  科学与人文：实践是真理尺度与价值尺度的统一}}
+\put(-12,108){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,108){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}1}}
+\put(23.7,108){\resizebox{84.0bp}{!}{\color{black}\fangsong\ft{12}{20}1、真理的内涵}}
+\put(-12,88){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,88){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}15}}
+\put(23.7,88){\resizebox{240.0bp}{!}{\color{black}\fangsong\ft{12}{20}2、真理在内容上的客观性与形式上的主观性}}
+\put(23.7,68){\resizebox{439.4bp}{!}{\color{black}\fangsong\ft{12}{20}~~~~真理的客观性指真理的内容是对客观事物及其规律的正确反映，真理中包含着不}}
+\put(23.7,48){\resizebox{439.4bp}{!}{\color{black}\fangsong\ft{12}{20}依赖于人和人的意识的客观内容。客观性是真理的本质属性，但是真理的形式又是主}}
+\end{picture}\par\endgroup
+\foot
+\begingroup\setlength{\unitlength}{1bp}\begin{picture}(487,715)
+\put(0,708){\makebox[487bp][s]{\color{sea}\sffamily\ft{9}{12}期末复习\quad / \quad 原文分级\hfill 级别在左\quad 题次在右}}
+\put(0,698){\color{pale}\rule{487bp}{.45pt}}
+\put(23.7,664){\resizebox{330.1bp}{!}{\color{black}\fangsong\ft{12}{20}观的，真理主要通过概念、判断、推理等主观形式表达出来。}}
+\put(-12,644){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,644){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}1}}
+\put(23.7,644){\resizebox{240.0bp}{!}{\color{black}\fangsong\ft{12}{20}3、真理在内容上的一元性与形式上的多样性}}
+\put(-12,624){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,624){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}16}}
+\put(23.7,624){\resizebox{216.0bp}{!}{\color{black}\fangsong\ft{12}{20}4、真理的绝对性与相对性及其辩证关系}}
+\put(-12,604){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,604){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}6}}
+\put(23.7,604){\resizebox{144.0bp}{!}{\color{black}\fangsong\ft{12}{20}5、真理和谬误的辩证关系}}
+\put(-12,584){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,584){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}14}}
+\put(23.7,584){\resizebox{168.0bp}{!}{\color{black}\fangsong\ft{12}{20}6、实践是检验真理的唯一标准}}
+\put(35.7,564){\resizebox{84.0bp}{!}{\color{black}\fangsong\ft{12}{20}（1）为什么？}}
+\put(35.7,544){\resizebox{120.0bp}{!}{\color{black}\fangsong\ft{12}{20}（2）逻辑证明的作用}}
+\put(35.7,524){\resizebox{252.0bp}{!}{\color{black}\fangsong\ft{12}{20}（3）实践标准的二重性（确定性与不确定性）}}
+\put(-12,504){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,504){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}14}}
+\put(23.7,504){\resizebox{336.1bp}{!}{\color{black}\fangsong\ft{12}{20}7、价值的内涵及其基本特性、价值评价的主要特点及最高标准}}
+\put(-12,484){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,484){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}3}}
+\put(23.7,484){\resizebox{144.0bp}{!}{\color{black}\fangsong\ft{12}{20}8、真理与价值的辩证统一}}
+\put(0,426){\makebox[487bp][c]{\color{black}\kaishu\ft{14}{21}专题九  唯物主义历史观：社会存在与社会意识的辩证关系}}
+\put(-12,406){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,406){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}7}}
+\put(23.7,406){\resizebox{439.3bp}{!}{\color{black}\fangsong\ft{12}{20}1、社会历史观的基本问题（社会存在与社会意识的关系问题）及其主要观点（唯心}}
+\put(23.7,386){\resizebox{102.0bp}{!}{\color{black}\fangsong\ft{12}{20}史观和唯物史观）}}
+\put(-12,366){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,366){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}1}}
+\put(23.7,366){\resizebox{132.0bp}{!}{\color{black}\fangsong\ft{12}{20}2、唯心史观的主要缺陷}}
+\put(-12,346){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,346){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}12}}
+\put(23.7,346){\resizebox{180.0bp}{!}{\color{black}\fangsong\ft{12}{20}3、社会存在的内涵及其基本要素}}
+\put(-12,326){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,326){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}10}}
+\put(23.7,326){\resizebox{156.0bp}{!}{\color{black}\fangsong\ft{12}{20}4、社会意识的内涵及其分类}}
+\put(-12,306){\makebox[22bp][c]{\ft{10}{12}\badge{S}}}\put(480,306){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}25}}
+\put(23.7,306){\resizebox{264.0bp}{!}{\color{black}\fangsong\ft{12}{20}5、社会存在和社会意识的辩证关系及其指导意义}}
+\put(0,248){\makebox[487bp][c]{\color{black}\kaishu\ft{14}{21}专题十  人类社会发展规律：社会基本矛盾及其形态更替}}
+\put(-12,228){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,228){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}8}}
+\put(23.7,228){\resizebox{439.3bp}{!}{\color{black}\fangsong\ft{12}{20}1、人类社会发展的基本规律是什么：生产力与生产关系、经济基础与上层建筑的矛}}
+\put(23.7,208){\resizebox{66.0bp}{!}{\color{black}\fangsong\ft{12}{20}盾运动规律}}
+\put(-12,188){\makebox[22bp][c]{\ft{10}{12}\badge{S}}}\put(480,188){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}27}}
+\put(23.7,188){\resizebox{228.0bp}{!}{\color{black}\fangsong\ft{12}{20}2、生产力与生产关系的内涵及其辩证关系}}
+\put(29.7,168){\resizebox{168.0bp}{!}{\color{black}\fangsong\ft{12}{20}（1）生产力的内涵和基本要素}}
+\put(29.7,148){\resizebox{288.0bp}{!}{\color{black}\fangsong\ft{12}{20}（2）生产关系的内涵、三个基本要素、两种基本类型}}
+\put(29.7,128){\resizebox{348.1bp}{!}{\color{black}\fangsong\ft{12}{20}（3）生产力与生产关系的辩证关系原理及其理论意义和现实意义}}
+\put(-12,108){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,108){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}14}}
+\put(23.7,108){\resizebox{240.0bp}{!}{\color{black}\fangsong\ft{12}{20}3、经济基础与上层建筑的内涵及其辩证关系}}
+\put(29.7,88){\resizebox{300.1bp}{!}{\color{black}\fangsong\ft{12}{20}（1）经济基础的内涵及其与经济制度、经济体制的关系}}
+\put(29.7,68){\resizebox{433.6bp}{!}{\color{black}\fangsong\ft{12}{20}（2）上层建筑的内涵、两个组成部分（即观念上层建筑和政治上层建筑）及其相互}}
+\put(23.7,48){\resizebox{30.0bp}{!}{\color{black}\fangsong\ft{12}{20}关系}}
+\end{picture}\par\endgroup
+\foot
+\begingroup\setlength{\unitlength}{1bp}\begin{picture}(487,715)
+\put(0,708){\makebox[487bp][s]{\color{sea}\sffamily\ft{9}{12}期末复习\quad / \quad 原文分级\hfill 级别在左\quad 题次在右}}
+\put(0,698){\color{pale}\rule{487bp}{.45pt}}
+\put(29.7,664){\resizebox{300.1bp}{!}{\color{black}\fangsong\ft{12}{20}（3）经济基础和上层建筑的辩证关系原理及其指导意义}}
+\put(-12,644){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,644){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}0}}
+\put(23.7,644){\resizebox{439.1bp}{!}{\color{black}\fangsong\ft{12}{20}4、唯物史观从社会进步和人的发展的内在联系出发，把人的发展从低级到高级依次}}
+\put(23.7,624){\resizebox{126.0bp}{!}{\color{black}\fangsong\ft{12}{20}更替概括为三个阶段。}}
+\put(-12,604){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,604){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}5}}
+\put(23.7,604){\resizebox{439.3bp}{!}{\color{black}\fangsong\ft{12}{20}5、社会形态的内涵，社会形态更替的统一性与多样性、必然性与历史选择性相统一}}
+\put(23.7,584){\resizebox{210.0bp}{!}{\color{black}\fangsong\ft{12}{20}等特征，人们的历史选择性的三层意思}}
+\put(0,526){\makebox[487bp][c]{\color{black}\kaishu\ft{14}{21}专题十一  人民创造历史：社会历史发展的动力与主体}}
+\put(-12,506){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,506){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}7}}
+\put(23.7,506){\resizebox{252.0bp}{!}{\color{black}\fangsong\ft{12}{20}1、社会基本矛盾及其在社会历史发展中的作用}}
+\put(-12,486){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,486){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}3}}
+\put(23.7,486){\resizebox{216.0bp}{!}{\color{black}\fangsong\ft{12}{20}2、社会基本矛盾与社会主要矛盾的关系}}
+\put(-12,466){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,466){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}3}}
+\put(23.7,466){\resizebox{108.0bp}{!}{\color{black}\fangsong\ft{12}{20}3、阶级和阶级斗争}}
+\put(29.7,446){\resizebox{324.1bp}{!}{\color{black}\fangsong\ft{12}{20}（1）阶级的实质：阶级是一个经济范畴，也是一个历史范畴}}
+\put(29.7,426){\resizebox{300.1bp}{!}{\color{black}\fangsong\ft{12}{20}（2）阶级斗争的实质、根源及其在阶级社会发展的作用}}
+\put(-12,406){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,406){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}3}}
+\put(23.7,406){\resizebox{144.0bp}{!}{\color{black}\fangsong\ft{12}{20}4、社会革命的实质与根源}}
+\put(-12,386){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,386){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}7}}
+\put(23.7,386){\resizebox{372.1bp}{!}{\color{black}\fangsong\ft{12}{20}5、改革在社会历史发展中的重要作用以及社会主义社会的改革的实质}}
+\put(-12,366){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,366){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}17}}
+\put(23.7,366){\resizebox{420.1bp}{!}{\color{black}\fangsong\ft{12}{20}6、科学技术对社会发展的两重作用，以及如何正确运用科学技术为人类造福。}}
+\put(-12,346){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,346){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}9}}
+\put(23.7,346){\resizebox{439.3bp}{!}{\color{black}\fangsong\ft{12}{20}7、两种历史观在历史创造者问题上的对立（唯心史观是英雄史观，唯物史观是群众}}
+\put(23.7,326){\resizebox{42.0bp}{!}{\color{black}\fangsong\ft{12}{20}史观）}}
+\put(-12,306){\makebox[22bp][c]{\ft{10}{12}\badge{S}}}\put(480,306){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}23}}
+\put(23.7,306){\resizebox{300.1bp}{!}{\color{black}\fangsong\ft{12}{20}8、人民群众的内涵、主体及其在创造历史过程中的作用}}
+\put(-12,286){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,286){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}2}}
+\put(23.7,286){\resizebox{192.0bp}{!}{\color{black}\fangsong\ft{12}{20}9、群众、阶级、政党、领袖的关系}}
+\put(0,228){\makebox[487bp][c]{\color{black}\kaishu\ft{14}{21}专题十二  劳动价值论：商品经济的基本要素和运行规律}}
+\put(-12,208){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,208){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}3}}
+\put(23.7,208){\resizebox{240.0bp}{!}{\color{black}\fangsong\ft{12}{20}1、商品经济的内涵及其产生的两个历史条件}}
+\put(-12,188){\makebox[22bp][c]{\ft{10}{12}\badge{S}}}\put(480,188){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}29}}
+\put(23.7,188){\resizebox{384.1bp}{!}{\color{black}\fangsong\ft{12}{20}2、商品的内涵、商品的二因素、劳动的二重性及其对应关系；交换价值}}
+\put(-12,168){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,168){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}7}}
+\put(23.7,168){\resizebox{336.1bp}{!}{\color{black}\fangsong\ft{12}{20}3、商品的价值量与社会必要劳动时间、劳动生产率之间的关系}}
+\put(47.7,148){\resizebox{415.4bp}{!}{\color{black}\fangsong\ft{12}{20}马克思在继承英国古典政治经济学劳动创造价值理论的同时，创立了劳动二重性}}
+\put(23.7,128){\resizebox{216.0bp}{!}{\color{black}\fangsong\ft{12}{20}理论，它是“理解政治经济学的枢纽”。}}
+\put(-12,108){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,108){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}1}}
+\put(23.7,108){\resizebox{120.0bp}{!}{\color{black}\fangsong\ft{12}{20}4、货币的内涵和职能}}
+\put(-12,88){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,88){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}14}}
+\put(23.7,88){\resizebox{372.1bp}{!}{\color{black}\fangsong\ft{12}{20}5、价值规律的主要内容、表现形式及其在市场资源配置过程中的作用}}
+\put(-12,68){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,68){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}4}}
+\put(23.7,68){\resizebox{132.0bp}{!}{\color{black}\fangsong\ft{12}{20}6、商品经济的基本矛盾}}
+\put(-12,48){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,48){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}7}}
+\put(23.7,48){\resizebox{156.0bp}{!}{\color{black}\fangsong\ft{12}{20}7、马克思劳动价值论的意义}}
+\end{picture}\par\endgroup
+\foot
+\begingroup\setlength{\unitlength}{1bp}\begin{picture}(487,715)
+\put(0,708){\makebox[487bp][s]{\color{sea}\sffamily\ft{9}{12}期末复习\quad / \quad 原文分级\hfill 级别在左\quad 题次在右}}
+\put(0,698){\color{pale}\rule{487bp}{.45pt}}
+\put(0,626){\makebox[487bp][c]{\color{black}\kaishu\ft{14}{21}专题十三  剩余价值论：揭开资本主义剥削的秘密}}
+\put(-12,606){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,606){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}4}}
+\put(23.7,606){\resizebox{264.0bp}{!}{\color{black}\fangsong\ft{12}{20}1、资本主义经济制度的实质及其形成的前提条件}}
+\put(-12,586){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,586){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}3}}
+\put(23.7,586){\resizebox{252.0bp}{!}{\color{black}\fangsong\ft{12}{20}2、劳动力商品的价值和使用价值所具有的特点}}
+\put(-12,566){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,566){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}1}}
+\put(23.7,566){\resizebox{120.0bp}{!}{\color{black}\fangsong\ft{12}{20}3、货币与资本的关系}}
+\put(-12,546){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,546){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}13}}
+\put(23.7,546){\resizebox{168.0bp}{!}{\color{black}\fangsong\ft{12}{20}4、资本主义生产过程的两重性}}
+\put(-12,526){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,526){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}12}}
+\put(23.7,526){\resizebox{402.1bp}{!}{\color{black}\fangsong\ft{12}{20}5、资本的实质及其分类（不变资本和可变资本）、资本有机构成的一般趋势}}
+\put(-12,506){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,506){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}4}}
+\put(23.7,506){\resizebox{180.0bp}{!}{\color{black}\fangsong\ft{12}{20}6、剩余价值生产的两种基本方法}}
+\put(-12,486){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,486){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}6}}
+\put(23.7,486){\resizebox{192.0bp}{!}{\color{black}\fangsong\ft{12}{20}7、资本主义工资的本质和表现形式}}
+\put(-12,466){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,466){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}1}}
+\put(23.7,466){\resizebox{132.0bp}{!}{\color{black}\fangsong\ft{12}{20}8、剩余价值理论的意义}}
+\put(-12,446){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,446){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}3}}
+\put(23.7,446){\resizebox{252.0bp}{!}{\color{black}\fangsong\ft{12}{20}9、资本主义的基本矛盾和经济危机的本质特征}}
+\put(0,388){\makebox[487bp][c]{\color{black}\kaishu\ft{14}{21}专题十四  资本主义发展：历史过程、当代变化与未来趋势}}
+\put(-12,368){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,368){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}7}}
+\put(23.7,368){\resizebox{192.0bp}{!}{\color{black}\fangsong\ft{12}{20}1、资本主义的发展经历的两个阶段}}
+\put(-12,348){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,348){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}9}}
+\put(23.7,348){\resizebox{180.0bp}{!}{\color{black}\fangsong\ft{12}{20}2、国家垄断资本主义产生的原因}}
+\put(-12,328){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,328){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}16}}
+\put(23.7,328){\resizebox{384.1bp}{!}{\color{black}\fangsong\ft{12}{20}3、第二次世界大战后，当代资本主义发生变化的主要表现、原因和实质}}
+\put(-12,308){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,308){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}7}}
+\put(23.7,308){\resizebox{192.0bp}{!}{\color{black}\fangsong\ft{12}{20}4、社会主义代替资本主义的必然性}}
+\put(0,250){\makebox[487bp][c]{\color{black}\kaishu\ft{14}{21}专题十五  科学社会主义：人类通往自由王国之路}}
+\put(-12,230){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,230){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}12}}
+\put(23.7,230){\resizebox{439.2bp}{!}{\color{black}\fangsong\ft{12}{20}1、社会主义经历的发展过程：从空想到科学、从理想到现实、从一国到多国、从苏}}
+\put(23.7,210){\resizebox{246.0bp}{!}{\color{black}\fangsong\ft{12}{20}东剧变到中国特色社会主义蓬勃兴起。其中：}}
+\put(47.7,190){\resizebox{415.7bp}{!}{\color{black}\fangsong\ft{12}{20}（1）空想社会主义的开山之作是1516~年英国人托马斯·莫尔所著《乌托邦》一}}
+\put(23.7,170){\resizebox{439.5bp}{!}{\color{black}\fangsong\ft{12}{20}书；19~世纪初期以圣西门、傅立叶、欧文为代表的空想社会主义是科学社会主义的直}}
+\put(23.7,150){\resizebox{78.0bp}{!}{\color{black}\fangsong\ft{12}{20}接思想来源。}}
+\put(47.7,130){\resizebox{415.3bp}{!}{\color{black}\fangsong\ft{12}{20}（2）马克思恩格斯创立了唯物史观和剩余价值学说，为实现社会主义从空想到}}
+\put(23.7,110){\resizebox{198.0bp}{!}{\color{black}\fangsong\ft{12}{20}科学的飞跃奠定了坚实的理论基础；}}
+\put(47.7,90){\resizebox{324.1bp}{!}{\color{black}\fangsong\ft{12}{20}（3）巴黎公社革命是无产阶级夺取政权的第一次伟大尝试；}}
+\put(47.7,70){\resizebox{415.4bp}{!}{\color{black}\fangsong\ft{12}{20}（4）1915~年，列宁在《论欧洲联邦口号》一文中明确指出：“经济和政治发展的}}
+\put(23.7,50){\resizebox{439.4bp}{!}{\color{black}\fangsong\ft{12}{20}不平衡是资本主义的绝对规律。由此就应得出结论：社会主义可能首先在少数甚至在}}
+\end{picture}\par\endgroup
+\foot
+\begingroup\setlength{\unitlength}{1bp}\begin{picture}(487,715)
+\put(0,708){\makebox[487bp][s]{\color{sea}\sffamily\ft{9}{12}期末复习\quad / \quad 原文分级\hfill 级别在左\quad 题次在右}}
+\put(0,698){\color{pale}\rule{487bp}{.45pt}}
+\put(23.7,664){\resizebox{204.0bp}{!}{\color{black}\fangsong\ft{12}{20}单独一个资本主义国家内获得胜利。”}}
+\put(47.7,644){\resizebox{415.5bp}{!}{\color{black}\fangsong\ft{12}{20}俄国十月革命，实现了社会主义从理想到现实的伟大飞跃，开辟了人类历史新纪}}
+\put(23.7,624){\resizebox{390.1bp}{!}{\color{black}\fangsong\ft{12}{20}元，建立了世界上第一个人民当家作主的社会主义国家——苏维埃俄国；}}
+\put(47.7,604){\resizebox{415.3bp}{!}{\color{black}\fangsong\ft{12}{20}（5）中国特色社会主义是科学社会主义在当代中国的成功实践，标志着世界社}}
+\put(23.7,584){\resizebox{439.4bp}{!}{\color{black}\fangsong\ft{12}{20}会主义正在开拓新的历史征程：21世纪世界社会主义的主流是科学社会主义，科学}}
+\put(23.7,564){\resizebox{210.0bp}{!}{\color{black}\fangsong\ft{12}{20}社会主义的主力是中国特色社会主义。}}
+\put(-12,544){\makebox[22bp][c]{\ft{10}{12}\badge{S}}}\put(480,544){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}21}}
+\put(23.7,544){\resizebox{348.1bp}{!}{\color{black}\fangsong\ft{12}{20}2、科学社会主义的十条基本原则及其与中国特色社会主义的关系}}
+\put(47.7,524){\resizebox{204.0bp}{!}{\color{black}\fangsong\ft{12}{20}（1）科学社会主义的十条基本原则；}}
+\put(47.7,504){\resizebox{415.3bp}{!}{\color{black}\fangsong\ft{12}{20}（2）“两个必然”（内容是什么，出自哪部著作）是科学社会主义的核心命题。}}
+\put(23.7,484){\resizebox{445.5bp}{!}{\color{black}\fangsong\ft{12}{20}是马克思、恩格斯研究人类历史发展，特别是资本主义历史发展所得出的基本结论。}}
+\put(47.7,464){\resizebox{415.4bp}{!}{\color{black}\fangsong\ft{12}{20}（3）“两个必然”的实现需要相应的历史条件。“两个决不会”（内容是什么，出}}
+\put(23.7,444){\resizebox{270.0bp}{!}{\color{black}\fangsong\ft{12}{20}自哪部著作）深刻揭示了社会形态更替的条件性。}}
+\put(47.7,424){\resizebox{415.3bp}{!}{\color{black}\fangsong\ft{12}{20}（4）正确把握科学社会主义的基本原则：第一，必须始终坚持科学社会主义基}}
+\put(23.7,404){\resizebox{439.4bp}{!}{\color{black}\fangsong\ft{12}{20}本原则，反对任何背离科学社会主义基本原则的错误倾向；第二，要善于把科学社会}}
+\put(23.7,384){\resizebox{439.4bp}{!}{\color{black}\fangsong\ft{12}{20}主义基本原则与本国实际和时代特征相结合，创造性地回答和解决社会主义革命、建}}
+\put(23.7,364){\resizebox{439.6bp}{!}{\color{black}\fangsong\ft{12}{20}设、改革中的重大问题；第三，紧跟时代和实践的发展，在不断总结新鲜经验中进一}}
+\put(23.7,344){\resizebox{210.0bp}{!}{\color{black}\fangsong\ft{12}{20}步丰富和发展科学社会主义基本原则。}}
+\put(47.7,324){\resizebox{415.3bp}{!}{\color{black}\fangsong\ft{12}{20}（5）中国特色社会主义是根植于中国大地、反映中国人民意愿、适应中国和时}}
+\put(23.7,304){\resizebox{439.5bp}{!}{\color{black}\fangsong\ft{12}{20}代发展进步要求的科学社会主义，它既坚持了科学社会主义基本原则，又根据时代条}}
+\put(23.7,284){\resizebox{439.4bp}{!}{\color{black}\fangsong\ft{12}{20}件赋予其鲜明的中国特色，是科学社会主义在中国的运用和发展，是扎根中国大地的}}
+\put(23.7,264){\resizebox{168.0bp}{!}{\color{black}\fangsong\ft{12}{20}科学社会主义。（“两个结合”）}}
+\put(-12,244){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,244){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}3}}
+\put(23.7,244){\resizebox{276.0bp}{!}{\color{black}\fangsong\ft{12}{20}3、马克思主义经典作家预见未来社会的方法论原则}}
+\put(-12,224){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,224){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}13}}
+\put(23.7,224){\resizebox{156.0bp}{!}{\color{black}\fangsong\ft{12}{20}4、共产主义社会的基本特征}}
+\put(23.7,204){\resizebox{439.3bp}{!}{\color{black}\fangsong\ft{12}{20}~~~实现人的自由而全面的发展，是马克思追求的根本价值目标，也是共产主义社会}}
+\put(23.7,184){\resizebox{78.0bp}{!}{\color{black}\fangsong\ft{12}{20}的根本特征。}}
+\put(-12,164){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,164){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}1}}
+\put(23.7,164){\resizebox{439.1bp}{!}{\color{black}\fangsong\ft{12}{20}5、共产主义一定要实现，共产主义一定能够实现，但共产主义的实现是一个十分漫}}
+\put(23.7,144){\resizebox{186.0bp}{!}{\color{black}\fangsong\ft{12}{20}长而且充满艰难曲折的历史过程。}}
+\end{picture}\par\endgroup
+\foot
+\begingroup\setlength{\unitlength}{1bp}\begin{picture}(487,715)
+\put(0,708){\makebox[487bp][s]{\color{sea}\sffamily\ft{9}{12}期末复习\quad / \quad 原文分级\hfill 级别在左\quad 题次在右}}
+\put(0,698){\color{pale}\rule{487bp}{.45pt}}
+\put(0,644){\makebox[487bp][c]{\color{black}\heiti\ft{16}{21}马基主要“原理”汇总}}
+\put(-12,624){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,624){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}7}}
+\put(23.7,624){\resizebox{144.0bp}{!}{\color{black}\fangsong\ft{12}{20}1、世界的物质统一性原理}}
+\put(-12,604){\makebox[22bp][c]{\ft{10}{12}\badge{S}}}\put(480,604){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}30}}
+\put(23.7,604){\resizebox{439.1bp}{!}{\color{black}\fangsong\ft{12}{20}2、物质与意识的辩证关系原理（包括物质决定意识原理，意识对物质有能动反作用}}
+\put(23.7,584){\resizebox{42.0bp}{!}{\color{black}\fangsong\ft{12}{20}原理）}}
+\put(-12,564){\makebox[22bp][c]{\ft{10}{12}\badge{S}}}\put(480,564){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}20}}
+\put(23.7,564){\resizebox{132.0bp}{!}{\color{black}\fangsong\ft{12}{20}3、事物的普遍联系原理}}
+\put(-12,544){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,544){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}14}}
+\put(23.7,544){\resizebox{132.0bp}{!}{\color{black}\fangsong\ft{12}{20}4、事物的变化发展原理}}
+\put(-12,524){\makebox[22bp][c]{\ft{10}{12}\badge{S}}}\put(480,524){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}55}}
+\put(23.7,524){\resizebox{439.3bp}{!}{\color{black}\fangsong\ft{12}{20}5、对立统一规律原理（包括：矛盾的同一性与斗争性的辩证关系原理、矛盾的特殊}}
+\put(23.7,504){\resizebox{270.0bp}{!}{\color{black}\fangsong\ft{12}{20}性原理、矛盾的普遍性与特殊性的辩证关系原理）}}
+\put(-12,484){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,484){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}16}}
+\put(23.7,484){\resizebox{120.0bp}{!}{\color{black}\fangsong\ft{12}{20}6、量变质变规律原理}}
+\put(-12,464){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,464){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}19}}
+\put(23.7,464){\resizebox{132.0bp}{!}{\color{black}\fangsong\ft{12}{20}7、否定之否定规律原理}}
+\put(-12,444){\makebox[22bp][c]{\ft{10}{12}\badge{S}}}\put(480,444){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}28}}
+\put(23.7,444){\resizebox{445.5bp}{!}{\color{black}\fangsong\ft{12}{20}8、实践与认识的辩证关系原理（包括实践决定认识原理，认识对实践有反作用原理）}}
+\put(-12,424){\makebox[22bp][c]{\ft{10}{12}\badge{B}}}\put(480,424){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}6}}
+\put(23.7,424){\resizebox{300.1bp}{!}{\color{black}\fangsong\ft{12}{20}9、认识的辨证发展过程（即实践、认识、再实践）原理}}
+\put(-12,404){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,404){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}16}}
+\put(23.7,404){\resizebox{234.0bp}{!}{\color{black}\fangsong\ft{12}{20}10、真理的绝对性与相对性的辩证关系原理}}
+\put(-12,384){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,384){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}3}}
+\put(23.7,384){\resizebox{198.0bp}{!}{\color{black}\fangsong\ft{12}{20}11、真理与价值的辩证统一关系原理}}
+\put(-12,364){\makebox[22bp][c]{\ft{10}{12}\badge{S}}}\put(480,364){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}25}}
+\put(23.7,364){\resizebox{439.3bp}{!}{\color{black}\fangsong\ft{12}{20}12、社会存在与社会意识的辩证关系原理（包括社会存在决定社会意识原理，社会意}}
+\put(23.7,344){\resizebox{162.0bp}{!}{\color{black}\fangsong\ft{12}{20}识具有独立性、反作用原理）}}
+\put(-12,324){\makebox[22bp][c]{\ft{10}{12}\badge{S}}}\put(480,324){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}49}}
+\put(23.7,324){\resizebox{439.4bp}{!}{\color{black}\fangsong\ft{12}{20}13、社会基本矛盾规律原理（包括生产力与生产关系的矛盾运动规律原理、经济基础}}
+\put(23.7,304){\resizebox{186.0bp}{!}{\color{black}\fangsong\ft{12}{20}与上层建筑的矛盾运动规律原理）}}
+\put(-12,284){\makebox[22bp][c]{\ft{10}{12}\badge{C}}}\put(480,284){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}5}}
+\put(23.7,284){\resizebox{270.0bp}{!}{\color{black}\fangsong\ft{12}{20}14、社会形态更替的统一性与多样性辩证关系原理}}
+\put(-12,264){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,264){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}17}}
+\put(23.7,264){\resizebox{198.0bp}{!}{\color{black}\fangsong\ft{12}{20}15、科学技术社会作用的两重性原理}}
+\put(-12,244){\makebox[22bp][c]{\ft{10}{12}\badge{S}}}\put(480,244){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}23}}
+\put(23.7,244){\resizebox{186.0bp}{!}{\color{black}\fangsong\ft{12}{20}16、人民群众是历史的创造者原理}}
+\put(-12,224){\makebox[22bp][c]{\ft{10}{12}\badge{A}}}\put(480,224){\makebox[24bp][c]{\color{mut}\sffamily\ft{9}{11}14}}
+\put(23.7,224){\resizebox{102.0bp}{!}{\color{black}\fangsong\ft{12}{20}17、价值规律原理}}
+\end{picture}\par\endgroup
+\foot
+\head{材料自测}{材料题 91 至 110 的答题切入点}{先遮住右侧两列，根据原题写出原理和对应事实。表内数字对应第 2 页的原理序号，括号内为专题编号。}
+{\renewcommand{\arraystretch}{1.22}\ft{10}{13}\setlength{\tabcolsep}{0pt}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rlll}\hline 题号&材料主题&第一问&第二问\\\hline
+91 & 经济转型与新质生产力 & 06 从数量积累到质量跃升 & 13 调整束缚创新的制度\\
+92 & 党纪学习与案例 & 08 在行动中检验学习效果 & 05 从个案把握共性\\
+93 & 马克思主义与发展道路 & 05 基本原理结合具体条件 & 07 曲折中把握前进方向\\
+94 & 市场改革与新质生产力 & 13 经济基础与上层建筑互动 & 09 试点、总结、推广再修正\\
+95 & 全面深化改革 & 04 条件变化催生新任务 & 13 教育科技人才制度联动\\
+96 & 民族理论与精神家园 & 05 立足民族发展的历史条件 & 12 共同认同反作用于实践\\
+97 & 文化传承与创新 & 05 共性通过具体文化体现 & 07 扬弃中实现守正创新\\
+98 & 科技与生产关系 & （10.2）科技提升生产能力 & 13 生产关系适应生产力\\
+99 & 不同所有制与改革 & 05 分析各自特点和需求 & 13 经济体制改革的牵引作用\\
+100 & 人工智能发展与监管 & 03 政策、教育、人才协同 & 15 在促进创新中控制风险\\
+101 & 人工智能研发 & 04 新事物成长有过程 & 08 应用提出问题并检验成果\\
+102 & 改革的范围与主体 & 03 各领域相互影响制约 & 16 尊重人民首创精神\\
+103 & 理论发展与中国化 & 09 实践推动认识逐步深化 & 05 共性与中国实际结合\\
+104 & 科技融合与成果转化 & 15 科技改变生产和生活 & 13 调整成果转化激励机制\\
+105 & 自主创新与生产力 & 04 用发展眼光看技术更替 & 13 破除生产关系中的制约\\
+106 & 所有制互补与文化 & 05 差异中形成有条件的统一 & 12 文化通过实践影响社会\\
+107 & 政绩观与人民立场 & 12 观念影响决策和行动 & 16 从群众需要出发看成效\\
+108 & 文旅融合与规划评估 & 03 说明旅游与文化互相促进 & 08 用监测结果修正举措\\
+109 & 市场体制与风险 & 13 制度适应生产力发展 & 06 控制积累，守住临界点\\
+110 & 人工智能治理 & 15 兼顾社会效益和潜在风险 & 05 按应用场景分类施策\\
+\hline\end{tabular*}\par}
+\subt{示范　/　材料 110 第二问}
+矛盾具有特殊性，不同应用场景的风险来源、影响范围和后果存在差异。例如普通文字润色和辅助医疗决策发生错误时，后果轻重不同。因此可以设置共同的安全底线，再按风险等级配置审核、人工复核和追责要求，做到具体问题具体分析。\par
+\subt{资料依据}
+《马克思主义基本原理》练习题库（2026 年秋季学期修订）及同学期期末复习知识点与主要“原理”汇总。中间九页保留汇总原文，页边分级与题次为新增标注。\par
+\foot\end{document}
